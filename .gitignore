@@ -1,0 +1,5 @@
+/target
+/paper_output
+paper*
+.env
+.venv/
